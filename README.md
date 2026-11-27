@@ -32,3 +32,7 @@ I got an offer from Altera, which is good.
 ### Updated Apr 1, 2026
 
 I'm a Sponge Ken, swimming in the ocean of knowledge.
+
+### Updated Nov 27, 2026
+
+I'm beginning working in the Embedded Solution team at Altera. I like this team. Meanwhile I'm doing some personal project for fun.
